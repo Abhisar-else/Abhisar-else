@@ -99,17 +99,6 @@ A deep-learning pipeline that classifies skin-lesion images and adds a fuzzy-log
 </p>
 
 ---
-
-## 📚 Learning & Certifications
-
-- ✅ **KNIME** Data Science Professional certification
-- ✅ **LinkedIn Learning:** Python for Data Science and NumPy Essential Training
-- 🔄 **Oracle Data Platform Foundations Associate** (in progress)
-- 📖 **NPTEL:** Introduction to Machine Learning (IIT Madras)
-- 📖 **Book:** *Hands-On Machine Learning* by Aurélien Géron
-
----
-
 ## 🏆 Achievements
 
 - 🏅 **3rd Runner-Up:** Internal Smart India Hackathon 2025
